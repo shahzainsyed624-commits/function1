@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulb Status</title>
+</head>
+<body>
+    <h1 id="bulbStatus">Bulb is OFF</h1>
+    <button id="onBtn">Turn ON</button>
+    <button id="offBtn">Turn OFF</button>
+
+    <script>
+        let bulbHeading = document.querySelector("#bulbStatus");
+        let onButton = document.querySelector("#onBtn");
+        let offButton = document.querySelector("#offBtn");
+
+        function turnOn() {
+            bulbHeading.innerHTML = "Bulb is ON";
+            console.log("Bulb Status: ON"); // Console me status
+        }
+
+        function turnOff() {
+            bulbHeading.innerHTML = "Bulb is OFF";
+            console.log("Bulb Status: OFF"); // Console me status
+        }
+
+        onButton.addEventListener("click", turnOn);
+        offButton.addEventListener("click", turnOff);
+
+        console.log("Bulb Status: OFF - Page loaded");
+    </script>
+</body>
+</html>

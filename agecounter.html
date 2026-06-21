@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+    <h1 id="age">18</h1>
+    <button id="birthdayBtn">Birthday</button>
+    <button id="backBtn">Go Back One Year</button>
+
+    <script>
+        let age = 18;
+        let ageHeading = document.querySelector("#age");
+        let birthdayBtn = document.querySelector("#birthdayBtn");
+        let backBtn = document.querySelector("#backBtn");
+
+        function incrementAge() {
+            age = age + 1;
+            ageHeading.innerHTML = age;
+            console.log("Current Age:", age); // Console me age print
+        }
+
+        function decrementAge() {
+            age = age - 1;
+            ageHeading.innerHTML = age;
+            console.log("Current Age:", age); // Console me age print
+        }
+
+        birthdayBtn.addEventListener("click", incrementAge);
+        backBtn.addEventListener("click", decrementAge);
+
+        console.log("Page loaded. Starting Age:", age);
+    </script>
+
+</body>
+</html>

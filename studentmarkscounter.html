@@ -1,0 +1,36 @@
+
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>Marks Counter</title>
+</head>
+<body>
+    <h1 id="marks">50</h1>
+    <button id="addBtn">Add Bonus Marks</button>
+    <button id="deductBtn">Deduct Marks</button>
+
+    <script>
+        let marks = 50;
+        let marksHeading = document.querySelector("#marks");
+        let addButton = document.querySelector("#addBtn");
+        let deductButton = document.querySelector("#deductBtn");
+
+        function addBonusMarks() {
+            marks = marks + 5;
+            marksHeading.innerHTML = marks;
+            console.log("Current Marks:", marks); // Console me marks print
+        }
+
+        function deductMarks() {
+            marks = marks - 5;
+            marksHeading.innerHTML = marks;
+            console.log("Current Marks:", marks); // Console me marks print
+        }
+
+        addButton.addEventListener("click", addBonusMarks);
+        deductButton.addEventListener("click", deductMarks);
+
+        console.log("Page loaded. Starting Marks:", marks); // Page load pe console
+    </script>
+</body>
+</html>
